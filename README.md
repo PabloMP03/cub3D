@@ -33,7 +33,6 @@ El motor utiliza el algoritmo **DDA (Digital Differential Analysis)** para calcu
 
 ## 📁 Estructura del Archivo `.cub`
 El programa acepta un archivo de configuración con el siguiente formato:
-```text
 NO ./path_to_the_north_texture.xpm
 SO ./path_to_the_south_texture.xpm
 WE ./path_to_the_west_texture.xpm
@@ -46,3 +45,35 @@ C 225,30,0
 100101
 101001
 111111
+
+---
+
+## 🔧 Instalación y Uso
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/tu_usuario/cub3d.git](https://github.com/tu_usuario/cub3d.git)
+   cd cub3d
+2. **Compilar el proyecto:**
+   ```bash
+   make
+3. **Ejecutar un mapa:**
+   ```bash
+   ./cub3D maps/mapa_ejemplo.cub
+
+---
+
+## 🕹️ Controles
+
+**Tecla,Acción**
+W --> Moverse hacia adelante
+
+S --> Moverse hacia atrás
+
+A --> Desplazamiento lateral izquierdo
+
+D --> Desplazamiento lateral derecho
+
+← / → -->Rotar la cámara
+
+ESC --> Cerrar el juego de forma segura

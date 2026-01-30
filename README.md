@@ -39,12 +39,17 @@ WE ./path_to_the_west_texture.xpm
 EA ./path_to_the_east_texture.xpm
 
 F 220,100,0
+
 C 225,30,0
 
-111111
+1111111
+
 100101
+
 101001
-111111
+
+1111111
+
 
 ---
 
@@ -66,6 +71,7 @@ C 225,30,0
 ## 🕹️ Controles
 
 **Tecla,Acción**
+
 W --> Moverse hacia adelante
 
 S --> Moverse hacia atrás
